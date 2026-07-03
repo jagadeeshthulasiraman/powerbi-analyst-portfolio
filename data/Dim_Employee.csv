@@ -1,0 +1,121 @@
+EmployeeID,EmployeeName,Department,JobTitle,HireDate,RegionID,Salary,ManagerID
+1,Anthony Perez,Sales,Sales Representative,2024-06-14,10,135300.0,3.0
+2,Jennifer Thomas,Sales,Account Executive,2024-06-18,1,117500.0,3.0
+3,Charles Wilson,Sales,Sales Manager,2022-12-17,5,62200.0,
+4,Susan Hernandez,Sales,Sales Manager,2023-07-08,2,89700.0,3.0
+5,Matthew Thomas,Sales,Account Executive,2019-03-05,3,76300.0,3.0
+6,John Hernandez,Sales,Account Executive,2022-06-29,9,48500.0,3.0
+7,Richard Taylor,Sales,Account Executive,2021-08-17,2,137200.0,3.0
+8,Michael Taylor,Sales,Sales Representative,2024-02-01,8,84300.0,3.0
+9,Michael Rodriguez,Sales,Account Executive,2023-08-04,8,117200.0,3.0
+10,Matthew Thomas,Sales,Sales Manager,2019-06-21,5,86600.0,3.0
+11,Matthew Garcia,Sales,Sales Representative,2018-04-29,10,120900.0,3.0
+12,John Davis,Sales,Account Executive,2024-03-06,1,97500.0,3.0
+13,Robert Thomas,Sales,Sales Representative,2023-03-06,2,106500.0,3.0
+14,Susan Thomas,Sales,Sales Manager,2021-04-10,9,112000.0,3.0
+15,Richard Miller,Sales,Account Executive,2020-09-25,8,97400.0,3.0
+16,William Harris,Sales,Sales Manager,2023-09-13,3,127100.0,3.0
+17,James Martinez,Sales,Account Executive,2021-10-24,9,70400.0,3.0
+18,Nancy Thomas,Sales,Sales Manager,2021-05-07,10,100100.0,3.0
+19,David Moore,Sales,Sales Representative,2023-01-04,9,91000.0,3.0
+20,Michael Thompson,Sales,Sales Manager,2022-03-26,8,133600.0,3.0
+21,Anthony Wilson,Sales,Sales Representative,2024-05-31,7,67200.0,3.0
+22,Betty Gonzalez,Sales,Sales Representative,2021-07-27,8,112000.0,3.0
+23,Robert Taylor,Sales,Account Executive,2019-09-16,8,136700.0,3.0
+24,Joseph Brown,Sales,Sales Manager,2021-09-21,2,128000.0,3.0
+25,Susan Lee,Finance,Finance Manager,2023-02-15,1,113600.0,
+26,William Hernandez,Finance,Financial Analyst,2018-11-03,8,119200.0,25.0
+27,Nancy Moore,Finance,Finance Manager,2022-06-17,2,125900.0,25.0
+28,Mary Martin,Finance,Accountant,2021-07-21,8,127900.0,25.0
+29,Lisa Williams,Finance,Financial Analyst,2020-08-19,5,139800.0,25.0
+30,Matthew Martinez,Finance,Accountant,2019-02-08,2,87100.0,25.0
+31,Elizabeth Lopez,Finance,Financial Analyst,2018-07-08,6,120600.0,25.0
+32,Susan Jackson,Finance,Accountant,2022-10-31,3,68200.0,25.0
+33,Karen Gonzalez,Finance,Finance Manager,2020-01-08,3,61600.0,25.0
+34,Robert Davis,Finance,Finance Manager,2020-09-13,8,131700.0,25.0
+35,James Clark,Finance,Accountant,2020-11-06,8,69300.0,25.0
+36,Joseph Lopez,Finance,Accountant,2021-03-24,9,60000.0,25.0
+37,Joseph Martinez,Finance,Finance Manager,2021-05-10,7,110600.0,25.0
+38,Richard Jackson,Finance,Financial Analyst,2022-04-25,8,55100.0,25.0
+39,Elizabeth Smith,Finance,Accountant,2024-06-12,5,139300.0,25.0
+40,Nancy Harris,Finance,Finance Manager,2022-06-10,5,45800.0,25.0
+41,Elizabeth Harris,Finance,Finance Manager,2018-07-20,10,115800.0,25.0
+42,Michael Martin,Finance,Financial Analyst,2024-10-22,6,65800.0,25.0
+43,Daniel Johnson,Finance,Accountant,2019-07-15,2,130800.0,25.0
+44,Lisa Jones,Finance,Accountant,2022-12-11,1,100100.0,25.0
+45,Jennifer Miller,Finance,Financial Analyst,2021-04-23,6,116000.0,25.0
+46,William Garcia,Finance,Financial Analyst,2024-01-19,6,95400.0,25.0
+47,David Clark,Finance,Accountant,2023-05-28,5,115900.0,25.0
+48,Linda Perez,Finance,Financial Analyst,2023-04-03,2,58400.0,25.0
+49,Betty Gonzalez,Human Resources,HR Manager,2022-06-16,9,79700.0,
+50,Barbara Perez,Human Resources,HR Generalist,2020-12-19,9,56700.0,49.0
+51,Daniel Lopez,Human Resources,HR Manager,2020-12-09,10,81200.0,49.0
+52,Sarah Hernandez,Human Resources,HR Generalist,2020-08-15,8,47400.0,49.0
+53,Joseph Thompson,Human Resources,HR Manager,2020-06-25,2,105400.0,49.0
+54,Mary Martinez,Human Resources,Recruiter,2022-07-31,2,58300.0,49.0
+55,Sarah Jones,Human Resources,Recruiter,2019-04-21,2,67300.0,49.0
+56,Lisa Thompson,Human Resources,Recruiter,2023-02-02,6,108700.0,49.0
+57,Robert Wilson,Human Resources,HR Manager,2022-09-13,10,115500.0,49.0
+58,William Johnson,Human Resources,HR Manager,2019-02-10,8,103500.0,49.0
+59,Linda Lopez,Human Resources,HR Manager,2022-02-26,4,87100.0,49.0
+60,Daniel Lopez,Human Resources,HR Generalist,2022-02-13,9,130700.0,49.0
+61,Patricia Anderson,Human Resources,HR Generalist,2022-06-19,5,63000.0,49.0
+62,Mary Clark,Human Resources,HR Generalist,2020-05-18,10,137300.0,49.0
+63,Michael Williams,Human Resources,Recruiter,2020-09-24,3,119800.0,49.0
+64,Linda Hernandez,Human Resources,HR Manager,2020-04-28,10,65500.0,49.0
+65,Robert Jones,Human Resources,HR Generalist,2024-09-07,1,71300.0,49.0
+66,James Jones,Human Resources,HR Manager,2020-10-23,3,55400.0,49.0
+67,James Garcia,Human Resources,HR Generalist,2022-01-07,4,100900.0,49.0
+68,Thomas Brown,Human Resources,Recruiter,2018-08-03,3,115500.0,49.0
+69,Barbara Taylor,Human Resources,HR Manager,2018-09-18,8,87600.0,49.0
+70,Karen Johnson,Human Resources,HR Manager,2019-03-23,8,92900.0,49.0
+71,James Johnson,Human Resources,HR Manager,2023-11-06,5,88500.0,49.0
+72,Jessica Thompson,Human Resources,Recruiter,2022-07-04,7,110200.0,49.0
+73,Robert Williams,Marketing,Campaign Manager,2018-10-29,2,75600.0,
+74,Sarah Thompson,Marketing,Marketing Specialist,2021-01-31,10,105100.0,73.0
+75,Joseph Taylor,Marketing,Campaign Manager,2022-04-10,10,95400.0,73.0
+76,Patricia Lee,Marketing,Marketing Analyst,2022-10-29,2,120300.0,73.0
+77,Linda Wilson,Marketing,Marketing Analyst,2024-03-08,4,85900.0,73.0
+78,Patricia Hernandez,Marketing,Campaign Manager,2023-02-01,7,84500.0,73.0
+79,Robert Perez,Marketing,Campaign Manager,2021-07-04,5,80600.0,73.0
+80,John Wilson,Marketing,Campaign Manager,2018-10-02,2,124000.0,73.0
+81,Charles Moore,Marketing,Marketing Specialist,2022-03-07,3,97900.0,73.0
+82,Nancy Harris,Marketing,Marketing Analyst,2021-09-12,2,84000.0,73.0
+83,Barbara Brown,Marketing,Campaign Manager,2018-07-30,5,102000.0,73.0
+84,Jessica Davis,Marketing,Marketing Analyst,2023-09-10,4,59700.0,73.0
+85,Anthony Rodriguez,Marketing,Marketing Specialist,2021-12-05,9,79900.0,73.0
+86,Anthony Martin,Marketing,Marketing Analyst,2020-07-15,7,125300.0,73.0
+87,Nancy Thompson,Marketing,Marketing Analyst,2024-03-30,1,102900.0,73.0
+88,Anthony Martinez,Marketing,Campaign Manager,2018-04-29,3,71000.0,73.0
+89,Robert Jackson,Marketing,Campaign Manager,2021-12-08,1,62200.0,73.0
+90,Daniel Smith,Marketing,Marketing Analyst,2022-06-30,2,58500.0,73.0
+91,Joseph Hernandez,Marketing,Marketing Specialist,2023-12-13,4,80700.0,73.0
+92,Anthony Jackson,Marketing,Marketing Specialist,2022-02-24,5,113600.0,73.0
+93,Anthony Martin,Marketing,Marketing Analyst,2018-12-14,1,59800.0,73.0
+94,Susan Thomas,Marketing,Marketing Specialist,2018-12-01,5,87100.0,73.0
+95,Anthony Taylor,Marketing,Marketing Analyst,2022-12-16,7,71000.0,73.0
+96,Nancy Perez,Marketing,Marketing Specialist,2021-11-14,7,55500.0,73.0
+97,Mary Davis,Operations,Ops Manager,2023-06-17,9,108400.0,
+98,Elizabeth Miller,Operations,Logistics Coordinator,2024-09-20,1,45700.0,97.0
+99,James Thomas,Operations,Operations Analyst,2020-11-12,5,76200.0,97.0
+100,Sarah Thompson,Operations,Ops Manager,2022-10-30,3,57300.0,97.0
+101,Betty Lopez,Operations,Operations Analyst,2023-08-12,9,124200.0,97.0
+102,Joseph Williams,Operations,Operations Analyst,2022-06-15,1,86400.0,97.0
+103,Matthew Lee,Operations,Logistics Coordinator,2024-06-16,7,99500.0,97.0
+104,David Garcia,Operations,Logistics Coordinator,2021-03-31,2,83500.0,97.0
+105,Patricia Davis,Operations,Ops Manager,2023-02-28,6,53400.0,97.0
+106,Richard Martinez,Operations,Logistics Coordinator,2024-08-09,7,94800.0,97.0
+107,Jennifer Williams,Operations,Ops Manager,2021-10-22,4,76600.0,97.0
+108,Anthony Lopez,Operations,Ops Manager,2019-04-13,9,93400.0,97.0
+109,William Miller,Operations,Logistics Coordinator,2019-08-28,4,54800.0,97.0
+110,Daniel Williams,Operations,Operations Analyst,2024-10-03,3,117200.0,97.0
+111,Anthony Jackson,Operations,Operations Analyst,2023-07-17,8,116700.0,97.0
+112,Daniel Hernandez,Operations,Logistics Coordinator,2024-05-01,10,75700.0,97.0
+113,Daniel Martinez,Operations,Operations Analyst,2022-12-07,2,89500.0,97.0
+114,John Martinez,Operations,Logistics Coordinator,2024-08-19,1,78400.0,97.0
+115,Elizabeth Williams,Operations,Logistics Coordinator,2023-01-26,1,50400.0,97.0
+116,Richard Anderson,Operations,Ops Manager,2019-01-05,10,101400.0,97.0
+117,Betty Jackson,Operations,Ops Manager,2024-03-20,1,87700.0,97.0
+118,Thomas Jones,Operations,Ops Manager,2020-02-11,6,102500.0,97.0
+119,David Thompson,Operations,Operations Analyst,2023-01-20,2,122000.0,97.0
+120,Matthew Anderson,Operations,Operations Analyst,2023-08-29,3,48700.0,97.0

@@ -1,0 +1,92 @@
+ProductID,ProductName,Category,SubCategory,UnitCost,UnitPrice
+1,Laptops Item 1,Electronics,Laptops,257.57,340.64
+2,Laptops Item 2,Electronics,Laptops,113.64,170.56
+3,Laptops Item 3,Electronics,Laptops,295.91,564.9
+4,Laptops Item 4,Electronics,Laptops,357.41,492.6
+5,Laptops Item 5,Electronics,Laptops,171.66,227.76
+6,Laptops Item 6,Electronics,Laptops,91.36,160.32
+7,Laptops Item 7,Electronics,Laptops,15.48,22.89
+8,Smartphones Item 1,Electronics,Smartphones,261.7,468.56
+9,Smartphones Item 2,Electronics,Smartphones,92.07,168.52
+10,Smartphones Item 3,Electronics,Smartphones,324.73,424.05
+11,Smartphones Item 4,Electronics,Smartphones,323.3,623.43
+12,Smartphones Item 5,Electronics,Smartphones,139.4,200.73
+13,Smartphones Item 6,Electronics,Smartphones,383.1,614.08
+14,Smartphones Item 7,Electronics,Smartphones,41.63,57.74
+15,Accessories Item 1,Electronics,Accessories,339.76,626.3
+16,Accessories Item 2,Electronics,Accessories,323.82,633.64
+17,Accessories Item 3,Electronics,Accessories,216.81,471.74
+18,Accessories Item 4,Electronics,Accessories,154.52,277.65
+19,Accessories Item 5,Electronics,Accessories,332.61,617.55
+20,Accessories Item 6,Electronics,Accessories,345.37,628.44
+21,Accessories Item 7,Electronics,Accessories,283.31,379.99
+22,Audio Item 1,Electronics,Audio,95.02,148.27
+23,Audio Item 2,Electronics,Audio,36.52,55.13
+24,Audio Item 3,Electronics,Audio,44.9,69.6
+25,Audio Item 4,Electronics,Audio,256.1,417.02
+26,Audio Item 5,Electronics,Audio,151.22,225.1
+27,Audio Item 6,Electronics,Audio,110.46,236.71
+28,Audio Item 7,Electronics,Audio,260.97,482.33
+29,Furniture Item 1,Home & Living,Furniture,72.6,142.02
+30,Furniture Item 2,Home & Living,Furniture,69.54,114.15
+31,Furniture Item 3,Home & Living,Furniture,395.86,742.63
+32,Furniture Item 4,Home & Living,Furniture,225.0,431.13
+33,Furniture Item 5,Home & Living,Furniture,337.93,675.32
+34,Furniture Item 6,Home & Living,Furniture,95.47,126.87
+35,Furniture Item 7,Home & Living,Furniture,129.6,199.71
+36,Kitchenware Item 1,Home & Living,Kitchenware,88.34,189.81
+37,Kitchenware Item 2,Home & Living,Kitchenware,351.17,555.98
+38,Kitchenware Item 3,Home & Living,Kitchenware,263.9,437.04
+39,Kitchenware Item 4,Home & Living,Kitchenware,366.25,627.37
+40,Kitchenware Item 5,Home & Living,Kitchenware,109.63,166.85
+41,Kitchenware Item 6,Home & Living,Kitchenware,226.74,348.38
+42,Kitchenware Item 7,Home & Living,Kitchenware,235.91,497.31
+43,Decor Item 1,Home & Living,Decor,162.76,243.71
+44,Decor Item 2,Home & Living,Decor,399.03,701.72
+45,Decor Item 3,Home & Living,Decor,40.91,54.92
+46,Decor Item 4,Home & Living,Decor,48.31,90.08
+47,Decor Item 5,Home & Living,Decor,317.87,534.0
+48,Decor Item 6,Home & Living,Decor,30.09,49.45
+49,Decor Item 7,Home & Living,Decor,398.47,707.76
+50,Menswear Item 1,Apparel,Menswear,388.58,806.19
+51,Menswear Item 2,Apparel,Menswear,9.54,18.59
+52,Menswear Item 3,Apparel,Menswear,274.28,489.12
+53,Menswear Item 4,Apparel,Menswear,110.4,207.21
+54,Menswear Item 5,Apparel,Menswear,49.06,82.97
+55,Menswear Item 6,Apparel,Menswear,184.22,397.63
+56,Menswear Item 7,Apparel,Menswear,350.96,539.44
+57,Womenswear Item 1,Apparel,Womenswear,202.73,296.15
+58,Womenswear Item 2,Apparel,Womenswear,365.49,761.49
+59,Womenswear Item 3,Apparel,Womenswear,122.89,230.43
+60,Womenswear Item 4,Apparel,Womenswear,245.54,352.98
+61,Womenswear Item 5,Apparel,Womenswear,306.19,546.68
+62,Womenswear Item 6,Apparel,Womenswear,312.56,555.52
+63,Womenswear Item 7,Apparel,Womenswear,5.23,8.32
+64,Footwear Item 1,Apparel,Footwear,12.69,27.11
+65,Footwear Item 2,Apparel,Footwear,352.1,721.28
+66,Footwear Item 3,Apparel,Footwear,126.47,171.0
+67,Footwear Item 4,Apparel,Footwear,351.81,757.18
+68,Footwear Item 5,Apparel,Footwear,38.83,67.46
+69,Footwear Item 6,Apparel,Footwear,32.34,64.18
+70,Footwear Item 7,Apparel,Footwear,307.5,435.28
+71,Stationery Item 1,Office Supplies,Stationery,192.74,345.93
+72,Stationery Item 2,Office Supplies,Stationery,109.7,228.75
+73,Stationery Item 3,Office Supplies,Stationery,172.14,256.6
+74,Stationery Item 4,Office Supplies,Stationery,218.02,426.65
+75,Stationery Item 5,Office Supplies,Stationery,84.45,133.48
+76,Stationery Item 6,Office Supplies,Stationery,398.08,750.34
+77,Stationery Item 7,Office Supplies,Stationery,178.05,314.4
+78,Storage Item 1,Office Supplies,Storage,52.8,79.32
+79,Storage Item 2,Office Supplies,Storage,138.54,253.46
+80,Storage Item 3,Office Supplies,Storage,95.9,143.68
+81,Storage Item 4,Office Supplies,Storage,33.04,61.72
+82,Storage Item 5,Office Supplies,Storage,95.43,201.82
+83,Storage Item 6,Office Supplies,Storage,344.56,469.9
+84,Storage Item 7,Office Supplies,Storage,99.01,188.32
+85,Printers Item 1,Office Supplies,Printers,89.62,127.18
+86,Printers Item 2,Office Supplies,Printers,374.53,679.37
+87,Printers Item 3,Office Supplies,Printers,191.71,384.6
+88,Printers Item 4,Office Supplies,Printers,323.96,476.66
+89,Printers Item 5,Office Supplies,Printers,43.29,73.07
+90,Printers Item 6,Office Supplies,Printers,172.31,296.43
+91,Printers Item 7,Office Supplies,Printers,292.98,558.43

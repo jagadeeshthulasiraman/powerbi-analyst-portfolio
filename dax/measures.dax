@@ -1,0 +1,145 @@
+// =====================================================================
+// DAX MEASURES — Power BI Analyst Portfolio
+// Organize these into Measure Tables per subject area inside Power BI
+// (Home tab > New Table, or use Tabular Editor to create display folders)
+// =====================================================================
+
+// ---------------------------------------------------------------
+// 1. SALES / BUSINESS ANALYST MEASURES
+// ---------------------------------------------------------------
+
+Total Revenue = SUM ( Fact_Sales[Revenue] )
+
+Total Profit = SUM ( Fact_Sales[Profit] )
+
+Total COGS = SUM ( Fact_Sales[COGS] )
+
+Profit Margin % =
+DIVIDE ( [Total Profit], [Total Revenue], 0 )
+
+Total Units Sold = SUM ( Fact_Sales[Quantity] )
+
+Average Order Value =
+DIVIDE ( [Total Revenue], DISTINCTCOUNT ( Fact_Sales[SalesID] ), 0 )
+
+Revenue LY =
+CALCULATE ( [Total Revenue], SAMEPERIODLASTYEAR ( Dim_Date[Date] ) )
+
+Revenue YoY % =
+DIVIDE ( [Total Revenue] - [Revenue LY], [Revenue LY], 0 )
+
+Revenue MTD =
+TOTALMTD ( [Total Revenue], Dim_Date[Date] )
+
+Revenue QTD =
+TOTALQTD ( [Total Revenue], Dim_Date[Date] )
+
+Revenue YTD =
+TOTALYTD ( [Total Revenue], Dim_Date[Date] )
+
+Running Total Revenue =
+CALCULATE (
+    [Total Revenue],
+    FILTER ( ALLSELECTED ( Dim_Date[Date] ), Dim_Date[Date] <= MAX ( Dim_Date[Date] ) )
+)
+
+Top Customer Rank =
+RANKX ( ALLSELECTED ( Dim_Customer[CustomerName] ), [Total Revenue], , DESC )
+
+// ---------------------------------------------------------------
+// 2. FINANCE / FINANCIAL ANALYST MEASURES
+// ---------------------------------------------------------------
+
+Total Budget = SUM ( Fact_Finance[Budget] )
+
+Total Actual = SUM ( Fact_Finance[Actual] )
+
+Budget Variance = [Total Actual] - [Total Budget]
+
+Budget Variance % =
+DIVIDE ( [Budget Variance], [Total Budget], 0 )
+
+Is Over Budget =
+IF ( [Budget Variance] > 0, "Over", "Under" )
+
+Expense Ratio % =
+VAR TotalExpense =
+    CALCULATE ( [Total Actual], Fact_Finance[Category] <> "Revenue" )
+VAR TotalRev =
+    CALCULATE ( [Total Actual], Fact_Finance[Category] = "Revenue" )
+RETURN
+    DIVIDE ( TotalExpense, TotalRev, 0 )
+
+// ---------------------------------------------------------------
+// 3. HR / PEOPLE ANALYST MEASURES
+// ---------------------------------------------------------------
+
+Headcount (Active) =
+CALCULATE ( DISTINCTCOUNT ( Fact_HR[EmployeeID] ), Fact_HR[IsActive] = 1 )
+
+Total Snapshot Rows = COUNTROWS ( Fact_HR )
+
+Attrition Count =
+CALCULATE ( DISTINCTCOUNT ( Fact_HR[EmployeeID] ), Fact_HR[IsActive] = 0 )
+
+Attrition Rate % =
+DIVIDE ( [Attrition Count], [Headcount (Active)] + [Attrition Count], 0 )
+
+Average Performance Rating =
+AVERAGE ( Fact_HR[PerformanceRating] )
+
+Average Engagement Score =
+AVERAGE ( Fact_HR[EngagementScore] )
+
+Average Tenure (Months) =
+AVERAGE ( Fact_HR[TenureMonths] )
+
+Average Salary =
+AVERAGE ( Dim_Employee[Salary] )
+
+// ---------------------------------------------------------------
+// 4. MARKETING / MARKETING ANALYST MEASURES
+// ---------------------------------------------------------------
+
+Total Impressions = SUM ( Fact_Marketing[Impressions] )
+
+Total Clicks = SUM ( Fact_Marketing[Clicks] )
+
+Total Conversions = SUM ( Fact_Marketing[Conversions] )
+
+Total Marketing Spend = SUM ( Fact_Marketing[Spend] )
+
+Click-Through Rate % =
+DIVIDE ( [Total Clicks], [Total Impressions], 0 )
+
+Conversion Rate % =
+DIVIDE ( [Total Conversions], [Total Clicks], 0 )
+
+Cost Per Click =
+DIVIDE ( [Total Marketing Spend], [Total Clicks], 0 )
+
+Cost Per Conversion =
+DIVIDE ( [Total Marketing Spend], [Total Conversions], 0 )
+
+Return on Ad Spend =
+// Approximates revenue attributable to marketing using average order value per conversion
+DIVIDE ( [Total Conversions] * [Average Order Value], [Total Marketing Spend], 0 )
+
+// ---------------------------------------------------------------
+// 5. GENERIC / DYNAMIC HELPERS (useful across all pages)
+// ---------------------------------------------------------------
+
+Selected KPI Value =
+// Pair with a disconnected "KPI Selector" table + SWITCH for dynamic KPI cards
+SWITCH (
+    SELECTEDVALUE ( KPI_Selector[KPI] ),
+    "Revenue", [Total Revenue],
+    "Profit", [Total Profit],
+    "Budget Variance", [Budget Variance],
+    "Attrition Rate", [Attrition Rate %],
+    "Conversion Rate", [Conversion Rate %],
+    [Total Revenue]
+)
+
+No Data Message =
+IF ( ISBLANK ( [Total Revenue] ), "No data for this selection", BLANK () )
